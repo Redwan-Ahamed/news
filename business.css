@@ -1,0 +1,31 @@
+/* ============================= */
+/* Business Section */
+/* ============================= */
+
+.business-hero{
+
+background:url("https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1600&q=80");
+
+background-size:cover;
+
+background-position:center;
+
+}
+
+.business-hero .hero-content h1{
+
+text-shadow:0 5px 25px rgba(245,158,11,.45);
+
+}
+
+body:has(.business-hero) .breaking-title{
+
+background:#f59e0b;
+
+}
+
+.business-hero ~ .news-container .card:hover{
+
+box-shadow:0 20px 45px rgba(245,158,11,.25);
+
+}

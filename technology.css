@@ -1,0 +1,33 @@
+.technology-hero{
+
+background:url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80");
+
+background-size:cover;
+
+background-position:center;
+
+}
+
+.breaking-title{
+
+background:#0ea5e9;
+
+}
+
+.technology-hero .hero-content h1{
+
+text-shadow:0 5px 25px rgba(0,212,255,.4);
+
+}
+
+.news-grid .card{
+
+border:1px solid rgba(255,255,255,.06);
+
+}
+
+.card:hover{
+
+box-shadow:0 20px 45px rgba(0,212,255,.18);
+
+}
